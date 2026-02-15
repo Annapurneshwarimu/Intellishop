@@ -1,0 +1,1244 @@
+[
+  {
+    "_id": "MP001",
+    "product_name": "Apple iPhone 15",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "12GB",
+      "storage": "512GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp001.jpg"
+  },
+  {
+    "_id": "MP002",
+    "product_name": "Apple iPhone 15 Plus",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "12GB",
+      "storage": "256GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp002.jpg"
+  },
+  {
+    "_id": "MP003",
+    "product_name": "Apple iPhone 15 Pro",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "8GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp003.jpg"
+  },
+  {
+    "_id": "MP004",
+    "product_name": "Apple iPhone 15 Pro Max",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "16GB",
+      "storage": "512GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp004.jpg"
+  },
+  {
+    "_id": "MP005",
+    "product_name": "Apple iPhone 16",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "16GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp005.jpg"
+  },
+  {
+    "_id": "MP006",
+    "product_name": "Apple iPhone 16 Plus",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "12GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp006.jpg"
+  },
+  {
+    "_id": "MP007",
+    "product_name": "Apple iPhone 16 Pro",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "8GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp007.jpg"
+  },
+  {
+    "_id": "MP008",
+    "product_name": "Apple iPhone 16 Pro Max",
+    "brand": "Apple",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "16GB",
+      "storage": "512GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp008.jpg"
+  },
+  {
+    "_id": "MP009",
+    "product_name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "16GB",
+      "storage": "128GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp009.jpg"
+  },
+  {
+    "_id": "MP010",
+    "product_name": "Samsung Galaxy S24+",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "8GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp010.jpg"
+  },
+  {
+    "_id": "MP011",
+    "product_name": "Samsung Galaxy S24 Ultra",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "16GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp011.jpg"
+  },
+  {
+    "_id": "MP012",
+    "product_name": "Samsung Galaxy S25",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "16GB",
+      "storage": "128GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp012.jpg"
+  },
+  {
+    "_id": "MP013",
+    "product_name": "Samsung Galaxy S25+",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "12GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp013.jpg"
+  },
+  {
+    "_id": "MP014",
+    "product_name": "Samsung Galaxy S25 Ultra",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "8GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp014.jpg"
+  },
+  {
+    "_id": "MP015",
+    "product_name": "Google Pixel 8",
+    "brand": "Google",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "8GB",
+      "storage": "256GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp015.jpg"
+  },
+  {
+    "_id": "MP016",
+    "product_name": "Google Pixel 8 Pro",
+    "brand": "Google",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "8GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp016.jpg"
+  },
+  {
+    "_id": "MP017",
+    "product_name": "Google Pixel 9",
+    "brand": "Google",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "12GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp017.jpg"
+  },
+  {
+    "_id": "MP018",
+    "product_name": "Google Pixel 9 Pro",
+    "brand": "Google",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "8GB",
+      "storage": "512GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp018.jpg"
+  },
+  {
+    "_id": "MP019",
+    "product_name": "OnePlus 12",
+    "brand": "OnePlus",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "12GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp019.jpg"
+  },
+  {
+    "_id": "MP020",
+    "product_name": "OnePlus 12R",
+    "brand": "OnePlus",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "12GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp020.jpg"
+  },
+  {
+    "_id": "MP021",
+    "product_name": "OnePlus 13",
+    "brand": "OnePlus",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "16GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp021.jpg"
+  },
+  {
+    "_id": "MP022",
+    "product_name": "Xiaomi 14",
+    "brand": "Xiaomi",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "12GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp022.jpg"
+  },
+  {
+    "_id": "MP023",
+    "product_name": "Xiaomi 14 Ultra",
+    "brand": "Xiaomi",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "8GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp023.jpg"
+  },
+  {
+    "_id": "MP024",
+    "product_name": "Nothing Phone (2)",
+    "brand": "Nothing",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "8GB",
+      "storage": "256GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp024.jpg"
+  },
+  {
+    "_id": "MP025",
+    "product_name": "Nothing Phone (2a)",
+    "brand": "Nothing",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "16GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp025.jpg"
+  },
+  {
+    "_id": "MP026",
+    "product_name": "Vivo X100",
+    "brand": "vivo",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "16GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp026.jpg"
+  },
+  {
+    "_id": "MP027",
+    "product_name": "Vivo X100 Pro",
+    "brand": "vivo",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "8GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp027.jpg"
+  },
+  {
+    "_id": "MP028",
+    "product_name": "OPPO Find X7",
+    "brand": "OPPO",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.5-inch AMOLED",
+      "ram": "8GB",
+      "storage": "256GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp028.jpg"
+  },
+  {
+    "_id": "MP029",
+    "product_name": "OPPO Find X7 Ultra",
+    "brand": "OPPO",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "16GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp029.jpg"
+  },
+  {
+    "_id": "MP030",
+    "product_name": "realme GT 6",
+    "brand": "realme",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "12GB",
+      "storage": "128GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp030.jpg"
+  },
+  {
+    "_id": "MP031",
+    "product_name": "iQOO 12",
+    "brand": "iQOO",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "8GB",
+      "storage": "512GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp031.jpg"
+  },
+  {
+    "_id": "MP032",
+    "product_name": "Samsung Galaxy A55",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "8GB",
+      "storage": "128GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp032.jpg"
+  },
+  {
+    "_id": "MP033",
+    "product_name": "Samsung Galaxy A35",
+    "brand": "Samsung",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "12GB",
+      "storage": "256GB",
+      "connectivity": "5G + eSIM"
+    },
+    "image_url": "/images/mp033.jpg"
+  },
+  {
+    "_id": "MP034",
+    "product_name": "Redmi Note 13 Pro+",
+    "brand": "Xiaomi",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.1-inch OLED",
+      "ram": "8GB",
+      "storage": "128GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp034.jpg"
+  },
+  {
+    "_id": "MP035",
+    "product_name": "Motorola Edge 50 Pro",
+    "brand": "Motorola",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.8-inch AMOLED",
+      "ram": "8GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp035.jpg"
+  },
+  {
+    "_id": "MP036",
+    "product_name": "Motorola Razr (2024)",
+    "brand": "Motorola",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "16GB",
+      "storage": "512GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp036.jpg"
+  },
+  {
+    "_id": "MP037",
+    "product_name": "ASUS ROG Phone 8",
+    "brand": "ASUS",
+    "category": "Smartphone",
+    "specifications": {
+      "display": "6.7-inch AMOLED",
+      "ram": "12GB",
+      "storage": "128GB",
+      "connectivity": "5G"
+    },
+    "image_url": "/images/mp037.jpg"
+  },
+  {
+    "_id": "MP038",
+    "product_name": "Apple MacBook Air 13 (M2)",
+    "brand": "Apple",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 5",
+      "ram": "32GB",
+      "storage": "512GB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp038.jpg"
+  },
+  {
+    "_id": "MP039",
+    "product_name": "Apple MacBook Air 13 (M3)",
+    "brand": "Apple",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "14-inch"
+    },
+    "image_url": "/images/mp039.jpg"
+  },
+  {
+    "_id": "MP040",
+    "product_name": "Apple MacBook Air 13 (M4)",
+    "brand": "Apple",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Apple Silicon",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "display": "14-inch"
+    },
+    "image_url": "/images/mp040.jpg"
+  },
+  {
+    "_id": "MP041",
+    "product_name": "Apple MacBook Pro 14 (M4)",
+    "brand": "Apple",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Intel Core i7",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp041.jpg"
+  },
+  {
+    "_id": "MP042",
+    "product_name": "Dell XPS 13",
+    "brand": "Dell",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 5",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "display": "15.6-inch"
+    },
+    "image_url": "/images/mp042.jpg"
+  },
+  {
+    "_id": "MP043",
+    "product_name": "Dell Inspiron 14",
+    "brand": "Dell",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "display": "14-inch"
+    },
+    "image_url": "/images/mp043.jpg"
+  },
+  {
+    "_id": "MP044",
+    "product_name": "Dell Inspiron 15",
+    "brand": "Dell",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "display": "15.6-inch"
+    },
+    "image_url": "/images/mp044.jpg"
+  },
+  {
+    "_id": "MP045",
+    "product_name": "HP Pavilion 15",
+    "brand": "HP",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "15.6-inch"
+    },
+    "image_url": "/images/mp045.jpg"
+  },
+  {
+    "_id": "MP046",
+    "product_name": "HP Envy 13",
+    "brand": "HP",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 7",
+      "ram": "32GB",
+      "storage": "1TB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp046.jpg"
+  },
+  {
+    "_id": "MP047",
+    "product_name": "Lenovo IdeaPad Slim 3",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 5",
+      "ram": "32GB",
+      "storage": "1TB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp047.jpg"
+  },
+  {
+    "_id": "MP048",
+    "product_name": "Lenovo Yoga Slim 7",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "1TB SSD",
+      "display": "15.6-inch"
+    },
+    "image_url": "/images/mp048.jpg"
+  },
+  {
+    "_id": "MP049",
+    "product_name": "Lenovo ThinkPad E14",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 7",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp049.jpg"
+  },
+  {
+    "_id": "MP050",
+    "product_name": "ASUS VivoBook 15",
+    "brand": "ASUS",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 5",
+      "ram": "8GB",
+      "storage": "1TB SSD",
+      "display": "15.6-inch"
+    },
+    "image_url": "/images/mp050.jpg"
+  },
+  {
+    "_id": "MP051",
+    "product_name": "ASUS Zenbook 14",
+    "brand": "ASUS",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 7",
+      "ram": "8GB",
+      "storage": "1TB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp051.jpg"
+  },
+  {
+    "_id": "MP052",
+    "product_name": "Acer Aspire Lite",
+    "brand": "Acer",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "display": "15.6-inch"
+    },
+    "image_url": "/images/mp052.jpg"
+  },
+  {
+    "_id": "MP053",
+    "product_name": "Acer Swift Go 14",
+    "brand": "Acer",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Apple Silicon",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "14-inch"
+    },
+    "image_url": "/images/mp053.jpg"
+  },
+  {
+    "_id": "MP054",
+    "product_name": "MSI Katana 15",
+    "brand": "MSI",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Apple Silicon",
+      "ram": "32GB",
+      "storage": "1TB SSD",
+      "display": "14-inch"
+    },
+    "image_url": "/images/mp054.jpg"
+  },
+  {
+    "_id": "MP055",
+    "product_name": "ASUS TUF Gaming A15",
+    "brand": "ASUS",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Intel Core i7",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "display": "14-inch"
+    },
+    "image_url": "/images/mp055.jpg"
+  },
+  {
+    "_id": "MP056",
+    "product_name": "Lenovo Legion 5",
+    "brand": "Lenovo",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "AMD Ryzen 5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp056.jpg"
+  },
+  {
+    "_id": "MP057",
+    "product_name": "HP Victus 15",
+    "brand": "HP",
+    "category": "Laptop",
+    "specifications": {
+      "cpu": "Intel Core i7",
+      "ram": "32GB",
+      "storage": "512GB SSD",
+      "display": "13.3-inch"
+    },
+    "image_url": "/images/mp057.jpg"
+  },
+  {
+    "_id": "MP058",
+    "product_name": "Sony BRAVIA 55-inch 4K",
+    "brand": "Sony",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "OLED",
+      "os": "Android TV"
+    },
+    "image_url": "/images/mp058.jpg"
+  },
+  {
+    "_id": "MP059",
+    "product_name": "Sony BRAVIA 65-inch 4K",
+    "brand": "Sony",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "Mini-LED",
+      "os": "webOS"
+    },
+    "image_url": "/images/mp059.jpg"
+  },
+  {
+    "_id": "MP060",
+    "product_name": "Samsung Crystal UHD 55-inch 4K",
+    "brand": "Samsung",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "Mini-LED",
+      "os": "Tizen"
+    },
+    "image_url": "/images/mp060.jpg"
+  },
+  {
+    "_id": "MP061",
+    "product_name": "Samsung Neo QLED 55-inch 4K",
+    "brand": "Samsung",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "LED",
+      "os": "Google TV"
+    },
+    "image_url": "/images/mp061.jpg"
+  },
+  {
+    "_id": "MP062",
+    "product_name": "Samsung OLED S95F 55-inch 4K",
+    "brand": "Samsung",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "QLED",
+      "os": "Google TV"
+    },
+    "image_url": "/images/mp062.jpg"
+  },
+  {
+    "_id": "MP063",
+    "product_name": "LG OLED C4 55-inch 4K",
+    "brand": "LG",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "QLED",
+      "os": "Google TV"
+    },
+    "image_url": "/images/mp063.jpg"
+  },
+  {
+    "_id": "MP064",
+    "product_name": "LG OLED G4 55-inch 4K",
+    "brand": "LG",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "Mini-LED",
+      "os": "Tizen"
+    },
+    "image_url": "/images/mp064.jpg"
+  },
+  {
+    "_id": "MP065",
+    "product_name": "TCL QLED 55-inch 4K",
+    "brand": "TCL",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "Mini-LED",
+      "os": "Tizen"
+    },
+    "image_url": "/images/mp065.jpg"
+  },
+  {
+    "_id": "MP066",
+    "product_name": "Hisense U7 Series 55-inch 4K",
+    "brand": "Hisense",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "OLED",
+      "os": "Google TV"
+    },
+    "image_url": "/images/mp066.jpg"
+  },
+  {
+    "_id": "MP067",
+    "product_name": "Xiaomi Smart TV X 55-inch 4K",
+    "brand": "Xiaomi",
+    "category": "Television",
+    "specifications": {
+      "resolution": "4K UHD",
+      "panel": "LED",
+      "os": "webOS"
+    },
+    "image_url": "/images/mp067.jpg"
+  },
+  {
+    "_id": "MP068",
+    "product_name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Headphones",
+    "specifications": {
+      "noise_cancellation": "ANC",
+      "battery": "40h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp068.jpg"
+  },
+  {
+    "_id": "MP069",
+    "product_name": "Bose QuietComfort Ultra Headphones",
+    "brand": "Bose",
+    "category": "Headphones",
+    "specifications": {
+      "noise_cancellation": "Hybrid ANC",
+      "battery": "40h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp069.jpg"
+  },
+  {
+    "_id": "MP070",
+    "product_name": "Sennheiser Momentum 4 Wireless",
+    "brand": "Sennheiser",
+    "category": "Headphones",
+    "specifications": {
+      "noise_cancellation": "Hybrid ANC",
+      "battery": "30h",
+      "connectivity": "Bluetooth 5.2"
+    },
+    "image_url": "/images/mp070.jpg"
+  },
+  {
+    "_id": "MP071",
+    "product_name": "Apple AirPods Pro (2nd Gen)",
+    "brand": "Apple",
+    "category": "Earbuds",
+    "specifications": {
+      "noise_cancellation": "ANC",
+      "battery": "60h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp071.jpg"
+  },
+  {
+    "_id": "MP072",
+    "product_name": "Sony WF-1000XM5",
+    "brand": "Sony",
+    "category": "Earbuds",
+    "specifications": {
+      "noise_cancellation": "Passive",
+      "battery": "20h",
+      "connectivity": "Bluetooth 5.2"
+    },
+    "image_url": "/images/mp072.jpg"
+  },
+  {
+    "_id": "MP073",
+    "product_name": "Bose QuietComfort Ultra Earbuds",
+    "brand": "Bose",
+    "category": "Earbuds",
+    "specifications": {
+      "noise_cancellation": "Hybrid ANC",
+      "battery": "30h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp073.jpg"
+  },
+  {
+    "_id": "MP074",
+    "product_name": "Samsung Galaxy Buds2 Pro",
+    "brand": "Samsung",
+    "category": "Earbuds",
+    "specifications": {
+      "noise_cancellation": "ANC",
+      "battery": "60h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp074.jpg"
+  },
+  {
+    "_id": "MP075",
+    "product_name": "JBL Tune 770NC",
+    "brand": "JBL",
+    "category": "Headphones",
+    "specifications": {
+      "noise_cancellation": "Passive",
+      "battery": "40h",
+      "connectivity": "Bluetooth 5.2"
+    },
+    "image_url": "/images/mp075.jpg"
+  },
+  {
+    "_id": "MP076",
+    "product_name": "JBL Flip 6",
+    "brand": "JBL",
+    "category": "Speaker",
+    "specifications": {
+      "type": "Portable",
+      "features": "Deep bass"
+    },
+    "image_url": "/images/mp076.jpg"
+  },
+  {
+    "_id": "MP077",
+    "product_name": "Marshall Emberton II",
+    "brand": "Marshall",
+    "category": "Speaker",
+    "specifications": {
+      "type": "Home",
+      "features": "Water-resistant"
+    },
+    "image_url": "/images/mp077.jpg"
+  },
+  {
+    "_id": "MP078",
+    "product_name": "boAt Nirvana 751 ANC",
+    "brand": "boAt",
+    "category": "Headphones",
+    "specifications": {
+      "noise_cancellation": "Hybrid ANC",
+      "battery": "20h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp078.jpg"
+  },
+  {
+    "_id": "MP079",
+    "product_name": "boAt Airdopes 441",
+    "brand": "boAt",
+    "category": "Earbuds",
+    "specifications": {
+      "noise_cancellation": "ANC",
+      "battery": "30h",
+      "connectivity": "Bluetooth 5.2"
+    },
+    "image_url": "/images/mp079.jpg"
+  },
+  {
+    "_id": "MP080",
+    "product_name": "Anker Soundcore Space One",
+    "brand": "Anker",
+    "category": "Headphones",
+    "specifications": {
+      "noise_cancellation": "Hybrid ANC",
+      "battery": "30h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp080.jpg"
+  },
+  {
+    "_id": "MP081",
+    "product_name": "Sonos Roam",
+    "brand": "Sonos",
+    "category": "Speaker",
+    "specifications": {
+      "type": "Home",
+      "features": "360° sound"
+    },
+    "image_url": "/images/mp081.jpg"
+  },
+  {
+    "_id": "MP082",
+    "product_name": "Noise Buds VS104",
+    "brand": "Noise",
+    "category": "Earbuds",
+    "specifications": {
+      "noise_cancellation": "Hybrid ANC",
+      "battery": "40h",
+      "connectivity": "Bluetooth 5.3"
+    },
+    "image_url": "/images/mp082.jpg"
+  },
+  {
+    "_id": "MP083",
+    "product_name": "Apple Watch Series 9",
+    "brand": "Apple",
+    "category": "Smartwatch",
+    "specifications": {
+      "battery": "14 days",
+      "health": "GPS"
+    },
+    "image_url": "/images/mp083.jpg"
+  },
+  {
+    "_id": "MP084",
+    "product_name": "Apple Watch Ultra 2",
+    "brand": "Apple",
+    "category": "Smartwatch",
+    "specifications": {
+      "battery": "14 days",
+      "health": "SpO2"
+    },
+    "image_url": "/images/mp084.jpg"
+  },
+  {
+    "_id": "MP085",
+    "product_name": "Samsung Galaxy Watch6",
+    "brand": "Samsung",
+    "category": "Smartwatch",
+    "specifications": {
+      "battery": "2 days",
+      "health": "GPS"
+    },
+    "image_url": "/images/mp085.jpg"
+  },
+  {
+    "_id": "MP086",
+    "product_name": "Samsung Galaxy Watch6 Classic",
+    "brand": "Samsung",
+    "category": "Smartwatch",
+    "specifications": {
+      "battery": "2 days",
+      "health": "Sleep tracking"
+    },
+    "image_url": "/images/mp086.jpg"
+  },
+  {
+    "_id": "MP087",
+    "product_name": "Garmin Venu 3",
+    "brand": "Garmin",
+    "category": "Smartwatch",
+    "specifications": {
+      "battery": "1 day",
+      "health": "Sleep tracking"
+    },
+    "image_url": "/images/mp087.jpg"
+  },
+  {
+    "_id": "MP088",
+    "product_name": "Fitbit Versa 4",
+    "brand": "Fitbit",
+    "category": "Smartwatch",
+    "specifications": {
+      "battery": "1 day",
+      "health": "GPS"
+    },
+    "image_url": "/images/mp088.jpg"
+  },
+  {
+    "_id": "MP089",
+    "product_name": "Apple iPad (10th Gen)",
+    "brand": "Apple",
+    "category": "Tablet",
+    "specifications": {
+      "display": "11-inch",
+      "storage": "256GB",
+      "connectivity": "Wi‑Fi + Cellular"
+    },
+    "image_url": "/images/mp089.jpg"
+  },
+  {
+    "_id": "MP090",
+    "product_name": "Apple iPad Air (M2)",
+    "brand": "Apple",
+    "category": "Tablet",
+    "specifications": {
+      "display": "12.9-inch",
+      "storage": "256GB",
+      "connectivity": "Wi‑Fi"
+    },
+    "image_url": "/images/mp090.jpg"
+  },
+  {
+    "_id": "MP091",
+    "product_name": "Apple iPad Pro 11 (M4)",
+    "brand": "Apple",
+    "category": "Tablet",
+    "specifications": {
+      "display": "11-inch",
+      "storage": "128GB",
+      "connectivity": "Wi‑Fi"
+    },
+    "image_url": "/images/mp091.jpg"
+  },
+  {
+    "_id": "MP092",
+    "product_name": "Samsung Galaxy Tab S9",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "specifications": {
+      "display": "12.9-inch",
+      "storage": "64GB",
+      "connectivity": "Wi‑Fi"
+    },
+    "image_url": "/images/mp092.jpg"
+  },
+  {
+    "_id": "MP093",
+    "product_name": "Samsung Galaxy Tab S9 FE",
+    "brand": "Samsung",
+    "category": "Tablet",
+    "specifications": {
+      "display": "11-inch",
+      "storage": "128GB",
+      "connectivity": "Wi‑Fi + Cellular"
+    },
+    "image_url": "/images/mp093.jpg"
+  },
+  {
+    "_id": "MP094",
+    "product_name": "Lenovo Tab P12",
+    "brand": "Lenovo",
+    "category": "Tablet",
+    "specifications": {
+      "display": "11-inch",
+      "storage": "256GB",
+      "connectivity": "Wi‑Fi"
+    },
+    "image_url": "/images/mp094.jpg"
+  },
+  {
+    "_id": "MP095",
+    "product_name": "Canon EOS 1500D",
+    "brand": "Canon",
+    "category": "Camera",
+    "specifications": {
+      "resolution": "24MP",
+      "stabilization": "Yes"
+    },
+    "image_url": "/images/mp095.jpg"
+  },
+  {
+    "_id": "MP096",
+    "product_name": "Canon EOS R10",
+    "brand": "Canon",
+    "category": "Camera",
+    "specifications": {
+      "resolution": "5.3K60",
+      "stabilization": "No"
+    },
+    "image_url": "/images/mp096.jpg"
+  },
+  {
+    "_id": "MP097",
+    "product_name": "Sony Alpha a6400",
+    "brand": "Sony",
+    "category": "Camera",
+    "specifications": {
+      "resolution": "4K60",
+      "stabilization": "Yes"
+    },
+    "image_url": "/images/mp097.jpg"
+  },
+  {
+    "_id": "MP098",
+    "product_name": "Nikon D5600",
+    "brand": "Nikon",
+    "category": "Camera",
+    "specifications": {
+      "resolution": "24MP",
+      "stabilization": "No"
+    },
+    "image_url": "/images/mp098.jpg"
+  },
+  {
+    "_id": "MP099",
+    "product_name": "GoPro HERO12 Black",
+    "brand": "GoPro",
+    "category": "Action Camera",
+    "specifications": {
+      "resolution": "26MP",
+      "stabilization": "No"
+    },
+    "image_url": "/images/mp099.jpg"
+  },
+  {
+    "_id": "MP100",
+    "product_name": "DJI Osmo Action 4",
+    "brand": "DJI",
+    "category": "Action Camera",
+    "specifications": {
+      "resolution": "24MP",
+      "stabilization": "No"
+    },
+    "image_url": "/images/mp100.jpg"
+  }
+]

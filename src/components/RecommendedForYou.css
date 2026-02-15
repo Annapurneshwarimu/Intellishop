@@ -1,0 +1,16 @@
+/* RecommendedForYou.css */
+.recommended-container {
+  padding: 2rem 0;
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.recommendation-header {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}

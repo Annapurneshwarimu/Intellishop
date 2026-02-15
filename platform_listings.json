@@ -1,0 +1,5002 @@
+[
+  {
+    "_id": "PL_MP001_AMAZ",
+    "master_product_id": "MP001",
+    "platform": "Amazon",
+    "price_inr": 50630,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp001",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP001_FLIP",
+    "master_product_id": "MP001",
+    "platform": "Flipkart",
+    "price_inr": 49250,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp001",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP001_CROM",
+    "master_product_id": "MP001",
+    "platform": "Croma",
+    "price_inr": 53730,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp001",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP001_VIJA",
+    "master_product_id": "MP001",
+    "platform": "Vijay Sales",
+    "price_inr": 50310,
+    "rating": 3.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp001",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP001_RELI",
+    "master_product_id": "MP001",
+    "platform": "Reliance Digital",
+    "price_inr": 53420,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp001",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP002_AMAZ",
+    "master_product_id": "MP002",
+    "platform": "Amazon",
+    "price_inr": 142020,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp002",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP002_FLIP",
+    "master_product_id": "MP002",
+    "platform": "Flipkart",
+    "price_inr": 141110,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp002",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP002_CROM",
+    "master_product_id": "MP002",
+    "platform": "Croma",
+    "price_inr": 139930,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp002",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP002_VIJA",
+    "master_product_id": "MP002",
+    "platform": "Vijay Sales",
+    "price_inr": 147240,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp002",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP002_RELI",
+    "master_product_id": "MP002",
+    "platform": "Reliance Digital",
+    "price_inr": 147140,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp002",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP003_AMAZ",
+    "master_product_id": "MP003",
+    "platform": "Amazon",
+    "price_inr": 144790,
+    "rating": 4.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp003",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP003_FLIP",
+    "master_product_id": "MP003",
+    "platform": "Flipkart",
+    "price_inr": 150810,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp003",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP003_CROM",
+    "master_product_id": "MP003",
+    "platform": "Croma",
+    "price_inr": 150740,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp003",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP003_VIJA",
+    "master_product_id": "MP003",
+    "platform": "Vijay Sales",
+    "price_inr": 148540,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp003",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP003_RELI",
+    "master_product_id": "MP003",
+    "platform": "Reliance Digital",
+    "price_inr": 152240,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp003",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP004_AMAZ",
+    "master_product_id": "MP004",
+    "platform": "Amazon",
+    "price_inr": 102660,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp004",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP004_FLIP",
+    "master_product_id": "MP004",
+    "platform": "Flipkart",
+    "price_inr": 101580,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp004",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP004_CROM",
+    "master_product_id": "MP004",
+    "platform": "Croma",
+    "price_inr": 103670,
+    "rating": 4.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp004",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP004_VIJA",
+    "master_product_id": "MP004",
+    "platform": "Vijay Sales",
+    "price_inr": 105390,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp004",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP004_RELI",
+    "master_product_id": "MP004",
+    "platform": "Reliance Digital",
+    "price_inr": 110070,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp004",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP005_AMAZ",
+    "master_product_id": "MP005",
+    "platform": "Amazon",
+    "price_inr": 145450,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp005",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP005_FLIP",
+    "master_product_id": "MP005",
+    "platform": "Flipkart",
+    "price_inr": 143630,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp005",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP005_CROM",
+    "master_product_id": "MP005",
+    "platform": "Croma",
+    "price_inr": 152370,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp005",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP005_VIJA",
+    "master_product_id": "MP005",
+    "platform": "Vijay Sales",
+    "price_inr": 150510,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp005",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP005_RELI",
+    "master_product_id": "MP005",
+    "platform": "Reliance Digital",
+    "price_inr": 157500,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp005",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP006_AMAZ",
+    "master_product_id": "MP006",
+    "platform": "Amazon",
+    "price_inr": 43550,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp006",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP006_FLIP",
+    "master_product_id": "MP006",
+    "platform": "Flipkart",
+    "price_inr": 42250,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp006",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP006_CROM",
+    "master_product_id": "MP006",
+    "platform": "Croma",
+    "price_inr": 42840,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp006",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP006_VIJA",
+    "master_product_id": "MP006",
+    "platform": "Vijay Sales",
+    "price_inr": 44180,
+    "rating": 4.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp006",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP006_RELI",
+    "master_product_id": "MP006",
+    "platform": "Reliance Digital",
+    "price_inr": 44580,
+    "rating": 3.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp006",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP007_AMAZ",
+    "master_product_id": "MP007",
+    "platform": "Amazon",
+    "price_inr": 139670,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp007",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP007_FLIP",
+    "master_product_id": "MP007",
+    "platform": "Flipkart",
+    "price_inr": 141160,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp007",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP007_CROM",
+    "master_product_id": "MP007",
+    "platform": "Croma",
+    "price_inr": 134540,
+    "rating": 4.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp007",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP007_VIJA",
+    "master_product_id": "MP007",
+    "platform": "Vijay Sales",
+    "price_inr": 139630,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp007",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP007_RELI",
+    "master_product_id": "MP007",
+    "platform": "Reliance Digital",
+    "price_inr": 141870,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp007",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP008_AMAZ",
+    "master_product_id": "MP008",
+    "platform": "Amazon",
+    "price_inr": 77870,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp008",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP008_FLIP",
+    "master_product_id": "MP008",
+    "platform": "Flipkart",
+    "price_inr": 73950,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp008",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP008_CROM",
+    "master_product_id": "MP008",
+    "platform": "Croma",
+    "price_inr": 76780,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp008",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP008_VIJA",
+    "master_product_id": "MP008",
+    "platform": "Vijay Sales",
+    "price_inr": 77900,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp008",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP008_RELI",
+    "master_product_id": "MP008",
+    "platform": "Reliance Digital",
+    "price_inr": 80150,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp008",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP009_AMAZ",
+    "master_product_id": "MP009",
+    "platform": "Amazon",
+    "price_inr": 74690,
+    "rating": 4.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp009",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP009_FLIP",
+    "master_product_id": "MP009",
+    "platform": "Flipkart",
+    "price_inr": 76200,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp009",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP009_CROM",
+    "master_product_id": "MP009",
+    "platform": "Croma",
+    "price_inr": 74230,
+    "rating": 4.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp009",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP009_VIJA",
+    "master_product_id": "MP009",
+    "platform": "Vijay Sales",
+    "price_inr": 76440,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp009",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP009_RELI",
+    "master_product_id": "MP009",
+    "platform": "Reliance Digital",
+    "price_inr": 74010,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp009",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP010_AMAZ",
+    "master_product_id": "MP010",
+    "platform": "Amazon",
+    "price_inr": 22500,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp010",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP010_FLIP",
+    "master_product_id": "MP010",
+    "platform": "Flipkart",
+    "price_inr": 23170,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp010",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP010_CROM",
+    "master_product_id": "MP010",
+    "platform": "Croma",
+    "price_inr": 23270,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp010",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP010_VIJA",
+    "master_product_id": "MP010",
+    "platform": "Vijay Sales",
+    "price_inr": 23840,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp010",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP010_RELI",
+    "master_product_id": "MP010",
+    "platform": "Reliance Digital",
+    "price_inr": 23560,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp010",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP011_AMAZ",
+    "master_product_id": "MP011",
+    "platform": "Amazon",
+    "price_inr": 49170,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp011",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP011_FLIP",
+    "master_product_id": "MP011",
+    "platform": "Flipkart",
+    "price_inr": 48540,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp011",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP011_CROM",
+    "master_product_id": "MP011",
+    "platform": "Croma",
+    "price_inr": 48320,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp011",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP011_VIJA",
+    "master_product_id": "MP011",
+    "platform": "Vijay Sales",
+    "price_inr": 51020,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp011",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP011_RELI",
+    "master_product_id": "MP011",
+    "platform": "Reliance Digital",
+    "price_inr": 52030,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp011",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP012_AMAZ",
+    "master_product_id": "MP012",
+    "platform": "Amazon",
+    "price_inr": 29040,
+    "rating": 3.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp012",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP012_FLIP",
+    "master_product_id": "MP012",
+    "platform": "Flipkart",
+    "price_inr": 31050,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp012",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP012_CROM",
+    "master_product_id": "MP012",
+    "platform": "Croma",
+    "price_inr": 31060,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp012",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP012_VIJA",
+    "master_product_id": "MP012",
+    "platform": "Vijay Sales",
+    "price_inr": 31030,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp012",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP012_RELI",
+    "master_product_id": "MP012",
+    "platform": "Reliance Digital",
+    "price_inr": 31340,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp012",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP013_AMAZ",
+    "master_product_id": "MP013",
+    "platform": "Amazon",
+    "price_inr": 51620,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp013",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP013_FLIP",
+    "master_product_id": "MP013",
+    "platform": "Flipkart",
+    "price_inr": 49170,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp013",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP013_CROM",
+    "master_product_id": "MP013",
+    "platform": "Croma",
+    "price_inr": 51020,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp013",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP013_VIJA",
+    "master_product_id": "MP013",
+    "platform": "Vijay Sales",
+    "price_inr": 49670,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp013",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP013_RELI",
+    "master_product_id": "MP013",
+    "platform": "Reliance Digital",
+    "price_inr": 50090,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp013",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP014_AMAZ",
+    "master_product_id": "MP014",
+    "platform": "Amazon",
+    "price_inr": 100850,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp014",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP014_FLIP",
+    "master_product_id": "MP014",
+    "platform": "Flipkart",
+    "price_inr": 99230,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp014",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP014_CROM",
+    "master_product_id": "MP014",
+    "platform": "Croma",
+    "price_inr": 100760,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp014",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP014_VIJA",
+    "master_product_id": "MP014",
+    "platform": "Vijay Sales",
+    "price_inr": 103060,
+    "rating": 4.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp014",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP014_RELI",
+    "master_product_id": "MP014",
+    "platform": "Reliance Digital",
+    "price_inr": 104870,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp014",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP015_AMAZ",
+    "master_product_id": "MP015",
+    "platform": "Amazon",
+    "price_inr": 30020,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp015",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP015_FLIP",
+    "master_product_id": "MP015",
+    "platform": "Flipkart",
+    "price_inr": 29350,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp015",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP015_CROM",
+    "master_product_id": "MP015",
+    "platform": "Croma",
+    "price_inr": 31000,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp015",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP015_VIJA",
+    "master_product_id": "MP015",
+    "platform": "Vijay Sales",
+    "price_inr": 30460,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp015",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP015_RELI",
+    "master_product_id": "MP015",
+    "platform": "Reliance Digital",
+    "price_inr": 29870,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp015",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP016_AMAZ",
+    "master_product_id": "MP016",
+    "platform": "Amazon",
+    "price_inr": 54410,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp016",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP016_FLIP",
+    "master_product_id": "MP016",
+    "platform": "Flipkart",
+    "price_inr": 54530,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp016",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP016_CROM",
+    "master_product_id": "MP016",
+    "platform": "Croma",
+    "price_inr": 54600,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp016",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP016_VIJA",
+    "master_product_id": "MP016",
+    "platform": "Vijay Sales",
+    "price_inr": 53010,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp016",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP016_RELI",
+    "master_product_id": "MP016",
+    "platform": "Reliance Digital",
+    "price_inr": 55140,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp016",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP017_AMAZ",
+    "master_product_id": "MP017",
+    "platform": "Amazon",
+    "price_inr": 152700,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp017",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP017_FLIP",
+    "master_product_id": "MP017",
+    "platform": "Flipkart",
+    "price_inr": 157190,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp017",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP017_CROM",
+    "master_product_id": "MP017",
+    "platform": "Croma",
+    "price_inr": 158350,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp017",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP017_VIJA",
+    "master_product_id": "MP017",
+    "platform": "Vijay Sales",
+    "price_inr": 154880,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp017",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP017_RELI",
+    "master_product_id": "MP017",
+    "platform": "Reliance Digital",
+    "price_inr": 156030,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp017",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP018_AMAZ",
+    "master_product_id": "MP018",
+    "platform": "Amazon",
+    "price_inr": 144940,
+    "rating": 4.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp018",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP018_FLIP",
+    "master_product_id": "MP018",
+    "platform": "Flipkart",
+    "price_inr": 141860,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp018",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP018_CROM",
+    "master_product_id": "MP018",
+    "platform": "Croma",
+    "price_inr": 139690,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp018",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP018_VIJA",
+    "master_product_id": "MP018",
+    "platform": "Vijay Sales",
+    "price_inr": 143290,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp018",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP018_RELI",
+    "master_product_id": "MP018",
+    "platform": "Reliance Digital",
+    "price_inr": 149470,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp018",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP019_AMAZ",
+    "master_product_id": "MP019",
+    "platform": "Amazon",
+    "price_inr": 137710,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp019",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP019_FLIP",
+    "master_product_id": "MP019",
+    "platform": "Flipkart",
+    "price_inr": 136700,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp019",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP019_CROM",
+    "master_product_id": "MP019",
+    "platform": "Croma",
+    "price_inr": 142130,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp019",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP019_VIJA",
+    "master_product_id": "MP019",
+    "platform": "Vijay Sales",
+    "price_inr": 144550,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp019",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP019_RELI",
+    "master_product_id": "MP019",
+    "platform": "Reliance Digital",
+    "price_inr": 142170,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp019",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP020_AMAZ",
+    "master_product_id": "MP020",
+    "platform": "Amazon",
+    "price_inr": 127660,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp020",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP020_FLIP",
+    "master_product_id": "MP020",
+    "platform": "Flipkart",
+    "price_inr": 135380,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp020",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP020_CROM",
+    "master_product_id": "MP020",
+    "platform": "Croma",
+    "price_inr": 130470,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp020",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP020_VIJA",
+    "master_product_id": "MP020",
+    "platform": "Vijay Sales",
+    "price_inr": 134030,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp020",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP020_RELI",
+    "master_product_id": "MP020",
+    "platform": "Reliance Digital",
+    "price_inr": 135730,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp020",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP021_AMAZ",
+    "master_product_id": "MP021",
+    "platform": "Amazon",
+    "price_inr": 92160,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp021",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP021_FLIP",
+    "master_product_id": "MP021",
+    "platform": "Flipkart",
+    "price_inr": 98290,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp021",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP021_CROM",
+    "master_product_id": "MP021",
+    "platform": "Croma",
+    "price_inr": 95430,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp021",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP021_VIJA",
+    "master_product_id": "MP021",
+    "platform": "Vijay Sales",
+    "price_inr": 98760,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp021",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP021_RELI",
+    "master_product_id": "MP021",
+    "platform": "Reliance Digital",
+    "price_inr": 99200,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp021",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP022_AMAZ",
+    "master_product_id": "MP022",
+    "platform": "Amazon",
+    "price_inr": 159500,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp022",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP022_FLIP",
+    "master_product_id": "MP022",
+    "platform": "Flipkart",
+    "price_inr": 162180,
+    "rating": 4.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp022",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP022_CROM",
+    "master_product_id": "MP022",
+    "platform": "Croma",
+    "price_inr": 165890,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp022",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP022_VIJA",
+    "master_product_id": "MP022",
+    "platform": "Vijay Sales",
+    "price_inr": 166640,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp022",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP022_RELI",
+    "master_product_id": "MP022",
+    "platform": "Reliance Digital",
+    "price_inr": 160780,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp022",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP023_AMAZ",
+    "master_product_id": "MP023",
+    "platform": "Amazon",
+    "price_inr": 130630,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp023",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP023_FLIP",
+    "master_product_id": "MP023",
+    "platform": "Flipkart",
+    "price_inr": 135860,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp023",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP023_CROM",
+    "master_product_id": "MP023",
+    "platform": "Croma",
+    "price_inr": 131860,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp023",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP023_VIJA",
+    "master_product_id": "MP023",
+    "platform": "Vijay Sales",
+    "price_inr": 140470,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp023",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP023_RELI",
+    "master_product_id": "MP023",
+    "platform": "Reliance Digital",
+    "price_inr": 130390,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp023",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP024_AMAZ",
+    "master_product_id": "MP024",
+    "platform": "Amazon",
+    "price_inr": 24870,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp024",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP024_FLIP",
+    "master_product_id": "MP024",
+    "platform": "Flipkart",
+    "price_inr": 25740,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp024",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP024_CROM",
+    "master_product_id": "MP024",
+    "platform": "Croma",
+    "price_inr": 26200,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp024",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP024_VIJA",
+    "master_product_id": "MP024",
+    "platform": "Vijay Sales",
+    "price_inr": 26610,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp024",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP024_RELI",
+    "master_product_id": "MP024",
+    "platform": "Reliance Digital",
+    "price_inr": 26450,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp024",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP025_AMAZ",
+    "master_product_id": "MP025",
+    "platform": "Amazon",
+    "price_inr": 23920,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp025",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP025_FLIP",
+    "master_product_id": "MP025",
+    "platform": "Flipkart",
+    "price_inr": 23000,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp025",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP025_CROM",
+    "master_product_id": "MP025",
+    "platform": "Croma",
+    "price_inr": 23520,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp025",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP025_VIJA",
+    "master_product_id": "MP025",
+    "platform": "Vijay Sales",
+    "price_inr": 24540,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp025",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP025_RELI",
+    "master_product_id": "MP025",
+    "platform": "Reliance Digital",
+    "price_inr": 23290,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp025",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP026_AMAZ",
+    "master_product_id": "MP026",
+    "platform": "Amazon",
+    "price_inr": 73550,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp026",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP026_FLIP",
+    "master_product_id": "MP026",
+    "platform": "Flipkart",
+    "price_inr": 72840,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp026",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP026_CROM",
+    "master_product_id": "MP026",
+    "platform": "Croma",
+    "price_inr": 73680,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp026",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP026_VIJA",
+    "master_product_id": "MP026",
+    "platform": "Vijay Sales",
+    "price_inr": 72640,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp026",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP026_RELI",
+    "master_product_id": "MP026",
+    "platform": "Reliance Digital",
+    "price_inr": 75340,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp026",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP027_AMAZ",
+    "master_product_id": "MP027",
+    "platform": "Amazon",
+    "price_inr": 83040,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp027",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP027_FLIP",
+    "master_product_id": "MP027",
+    "platform": "Flipkart",
+    "price_inr": 85720,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp027",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP027_CROM",
+    "master_product_id": "MP027",
+    "platform": "Croma",
+    "price_inr": 83760,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp027",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP027_VIJA",
+    "master_product_id": "MP027",
+    "platform": "Vijay Sales",
+    "price_inr": 87350,
+    "rating": 4.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp027",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP027_RELI",
+    "master_product_id": "MP027",
+    "platform": "Reliance Digital",
+    "price_inr": 88050,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp027",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP028_AMAZ",
+    "master_product_id": "MP028",
+    "platform": "Amazon",
+    "price_inr": 32180,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp028",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP028_FLIP",
+    "master_product_id": "MP028",
+    "platform": "Flipkart",
+    "price_inr": 30270,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp028",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP028_CROM",
+    "master_product_id": "MP028",
+    "platform": "Croma",
+    "price_inr": 32740,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp028",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP028_VIJA",
+    "master_product_id": "MP028",
+    "platform": "Vijay Sales",
+    "price_inr": 32370,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp028",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP028_RELI",
+    "master_product_id": "MP028",
+    "platform": "Reliance Digital",
+    "price_inr": 32330,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp028",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP029_AMAZ",
+    "master_product_id": "MP029",
+    "platform": "Amazon",
+    "price_inr": 31190,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp029",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP029_FLIP",
+    "master_product_id": "MP029",
+    "platform": "Flipkart",
+    "price_inr": 31810,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp029",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP029_CROM",
+    "master_product_id": "MP029",
+    "platform": "Croma",
+    "price_inr": 32610,
+    "rating": 4.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp029",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP029_VIJA",
+    "master_product_id": "MP029",
+    "platform": "Vijay Sales",
+    "price_inr": 31620,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp029",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP029_RELI",
+    "master_product_id": "MP029",
+    "platform": "Reliance Digital",
+    "price_inr": 32980,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp029",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP030_AMAZ",
+    "master_product_id": "MP030",
+    "platform": "Amazon",
+    "price_inr": 118200,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp030",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP030_FLIP",
+    "master_product_id": "MP030",
+    "platform": "Flipkart",
+    "price_inr": 121690,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp030",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP030_CROM",
+    "master_product_id": "MP030",
+    "platform": "Croma",
+    "price_inr": 124200,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp030",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP030_VIJA",
+    "master_product_id": "MP030",
+    "platform": "Vijay Sales",
+    "price_inr": 121920,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp030",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP030_RELI",
+    "master_product_id": "MP030",
+    "platform": "Reliance Digital",
+    "price_inr": 122040,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp030",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP031_AMAZ",
+    "master_product_id": "MP031",
+    "platform": "Amazon",
+    "price_inr": 97930,
+    "rating": 4.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp031",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP031_FLIP",
+    "master_product_id": "MP031",
+    "platform": "Flipkart",
+    "price_inr": 96260,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp031",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP031_CROM",
+    "master_product_id": "MP031",
+    "platform": "Croma",
+    "price_inr": 100050,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp031",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP031_VIJA",
+    "master_product_id": "MP031",
+    "platform": "Vijay Sales",
+    "price_inr": 97470,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp031",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP031_RELI",
+    "master_product_id": "MP031",
+    "platform": "Reliance Digital",
+    "price_inr": 100120,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp031",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP032_AMAZ",
+    "master_product_id": "MP032",
+    "platform": "Amazon",
+    "price_inr": 75820,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp032",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP032_FLIP",
+    "master_product_id": "MP032",
+    "platform": "Flipkart",
+    "price_inr": 72920,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp032",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP032_CROM",
+    "master_product_id": "MP032",
+    "platform": "Croma",
+    "price_inr": 73290,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp032",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP032_VIJA",
+    "master_product_id": "MP032",
+    "platform": "Vijay Sales",
+    "price_inr": 76580,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp032",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP032_RELI",
+    "master_product_id": "MP032",
+    "platform": "Reliance Digital",
+    "price_inr": 73140,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp032",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP033_AMAZ",
+    "master_product_id": "MP033",
+    "platform": "Amazon",
+    "price_inr": 15680,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp033",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP033_FLIP",
+    "master_product_id": "MP033",
+    "platform": "Flipkart",
+    "price_inr": 16030,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp033",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP033_CROM",
+    "master_product_id": "MP033",
+    "platform": "Croma",
+    "price_inr": 15300,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp033",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP033_VIJA",
+    "master_product_id": "MP033",
+    "platform": "Vijay Sales",
+    "price_inr": 16430,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp033",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP033_RELI",
+    "master_product_id": "MP033",
+    "platform": "Reliance Digital",
+    "price_inr": 16020,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp033",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP034_AMAZ",
+    "master_product_id": "MP034",
+    "platform": "Amazon",
+    "price_inr": 50040,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp034",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP034_FLIP",
+    "master_product_id": "MP034",
+    "platform": "Flipkart",
+    "price_inr": 51190,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp034",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP034_CROM",
+    "master_product_id": "MP034",
+    "platform": "Croma",
+    "price_inr": 51340,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp034",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP034_VIJA",
+    "master_product_id": "MP034",
+    "platform": "Vijay Sales",
+    "price_inr": 48800,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp034",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP034_RELI",
+    "master_product_id": "MP034",
+    "platform": "Reliance Digital",
+    "price_inr": 51840,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp034",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP035_AMAZ",
+    "master_product_id": "MP035",
+    "platform": "Amazon",
+    "price_inr": 17340,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp035",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP035_FLIP",
+    "master_product_id": "MP035",
+    "platform": "Flipkart",
+    "price_inr": 17720,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp035",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP035_CROM",
+    "master_product_id": "MP035",
+    "platform": "Croma",
+    "price_inr": 17280,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp035",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP035_VIJA",
+    "master_product_id": "MP035",
+    "platform": "Vijay Sales",
+    "price_inr": 18160,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp035",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP035_RELI",
+    "master_product_id": "MP035",
+    "platform": "Reliance Digital",
+    "price_inr": 17340,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp035",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP036_AMAZ",
+    "master_product_id": "MP036",
+    "platform": "Amazon",
+    "price_inr": 142040,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp036",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP036_FLIP",
+    "master_product_id": "MP036",
+    "platform": "Flipkart",
+    "price_inr": 140960,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp036",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP036_CROM",
+    "master_product_id": "MP036",
+    "platform": "Croma",
+    "price_inr": 144320,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp036",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP036_VIJA",
+    "master_product_id": "MP036",
+    "platform": "Vijay Sales",
+    "price_inr": 140870,
+    "rating": 4.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp036",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP036_RELI",
+    "master_product_id": "MP036",
+    "platform": "Reliance Digital",
+    "price_inr": 139940,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp036",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP037_AMAZ",
+    "master_product_id": "MP037",
+    "platform": "Amazon",
+    "price_inr": 33720,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp037",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP037_FLIP",
+    "master_product_id": "MP037",
+    "platform": "Flipkart",
+    "price_inr": 32560,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp037",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP037_CROM",
+    "master_product_id": "MP037",
+    "platform": "Croma",
+    "price_inr": 33670,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp037",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP037_VIJA",
+    "master_product_id": "MP037",
+    "platform": "Vijay Sales",
+    "price_inr": 34140,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp037",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP037_RELI",
+    "master_product_id": "MP037",
+    "platform": "Reliance Digital",
+    "price_inr": 34260,
+    "rating": 4.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp037",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP038_AMAZ",
+    "master_product_id": "MP038",
+    "platform": "Amazon",
+    "price_inr": 45930,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp038",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP038_FLIP",
+    "master_product_id": "MP038",
+    "platform": "Flipkart",
+    "price_inr": 48240,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp038",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP038_CROM",
+    "master_product_id": "MP038",
+    "platform": "Croma",
+    "price_inr": 47820,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp038",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP038_VIJA",
+    "master_product_id": "MP038",
+    "platform": "Vijay Sales",
+    "price_inr": 49850,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp038",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP038_RELI",
+    "master_product_id": "MP038",
+    "platform": "Reliance Digital",
+    "price_inr": 47820,
+    "rating": 3.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp038",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP039_AMAZ",
+    "master_product_id": "MP039",
+    "platform": "Amazon",
+    "price_inr": 110380,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp039",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP039_FLIP",
+    "master_product_id": "MP039",
+    "platform": "Flipkart",
+    "price_inr": 116430,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp039",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP039_CROM",
+    "master_product_id": "MP039",
+    "platform": "Croma",
+    "price_inr": 118270,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp039",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP039_VIJA",
+    "master_product_id": "MP039",
+    "platform": "Vijay Sales",
+    "price_inr": 111650,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp039",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP039_RELI",
+    "master_product_id": "MP039",
+    "platform": "Reliance Digital",
+    "price_inr": 111950,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp039",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP040_AMAZ",
+    "master_product_id": "MP040",
+    "platform": "Amazon",
+    "price_inr": 202810,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp040",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP040_FLIP",
+    "master_product_id": "MP040",
+    "platform": "Flipkart",
+    "price_inr": 198790,
+    "rating": 4.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp040",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP040_CROM",
+    "master_product_id": "MP040",
+    "platform": "Croma",
+    "price_inr": 205000,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp040",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP040_VIJA",
+    "master_product_id": "MP040",
+    "platform": "Vijay Sales",
+    "price_inr": 211160,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp040",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP040_RELI",
+    "master_product_id": "MP040",
+    "platform": "Reliance Digital",
+    "price_inr": 202210,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp040",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP041_AMAZ",
+    "master_product_id": "MP041",
+    "platform": "Amazon",
+    "price_inr": 183260,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp041",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP041_FLIP",
+    "master_product_id": "MP041",
+    "platform": "Flipkart",
+    "price_inr": 181070,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp041",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP041_CROM",
+    "master_product_id": "MP041",
+    "platform": "Croma",
+    "price_inr": 183450,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp041",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP041_VIJA",
+    "master_product_id": "MP041",
+    "platform": "Vijay Sales",
+    "price_inr": 183600,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp041",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP041_RELI",
+    "master_product_id": "MP041",
+    "platform": "Reliance Digital",
+    "price_inr": 179710,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp041",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP042_AMAZ",
+    "master_product_id": "MP042",
+    "platform": "Amazon",
+    "price_inr": 77700,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp042",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP042_FLIP",
+    "master_product_id": "MP042",
+    "platform": "Flipkart",
+    "price_inr": 76230,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp042",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP042_CROM",
+    "master_product_id": "MP042",
+    "platform": "Croma",
+    "price_inr": 80600,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp042",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP042_VIJA",
+    "master_product_id": "MP042",
+    "platform": "Vijay Sales",
+    "price_inr": 78430,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp042",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP042_RELI",
+    "master_product_id": "MP042",
+    "platform": "Reliance Digital",
+    "price_inr": 77830,
+    "rating": 3.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp042",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP043_AMAZ",
+    "master_product_id": "MP043",
+    "platform": "Amazon",
+    "price_inr": 216210,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp043",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP043_FLIP",
+    "master_product_id": "MP043",
+    "platform": "Flipkart",
+    "price_inr": 217330,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp043",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP043_CROM",
+    "master_product_id": "MP043",
+    "platform": "Croma",
+    "price_inr": 225030,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp043",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP043_VIJA",
+    "master_product_id": "MP043",
+    "platform": "Vijay Sales",
+    "price_inr": 220770,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp043",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP043_RELI",
+    "master_product_id": "MP043",
+    "platform": "Reliance Digital",
+    "price_inr": 224490,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp043",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP044_AMAZ",
+    "master_product_id": "MP044",
+    "platform": "Amazon",
+    "price_inr": 256120,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp044",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP044_FLIP",
+    "master_product_id": "MP044",
+    "platform": "Flipkart",
+    "price_inr": 245780,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp044",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP044_CROM",
+    "master_product_id": "MP044",
+    "platform": "Croma",
+    "price_inr": 268080,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp044",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP044_VIJA",
+    "master_product_id": "MP044",
+    "platform": "Vijay Sales",
+    "price_inr": 262930,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp044",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP044_RELI",
+    "master_product_id": "MP044",
+    "platform": "Reliance Digital",
+    "price_inr": 262620,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp044",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP045_AMAZ",
+    "master_product_id": "MP045",
+    "platform": "Amazon",
+    "price_inr": 77470,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp045",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP045_FLIP",
+    "master_product_id": "MP045",
+    "platform": "Flipkart",
+    "price_inr": 81360,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp045",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP045_CROM",
+    "master_product_id": "MP045",
+    "platform": "Croma",
+    "price_inr": 78580,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp045",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP045_VIJA",
+    "master_product_id": "MP045",
+    "platform": "Vijay Sales",
+    "price_inr": 81280,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp045",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP045_RELI",
+    "master_product_id": "MP045",
+    "platform": "Reliance Digital",
+    "price_inr": 82560,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp045",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP046_AMAZ",
+    "master_product_id": "MP046",
+    "platform": "Amazon",
+    "price_inr": 94460,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp046",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP046_FLIP",
+    "master_product_id": "MP046",
+    "platform": "Flipkart",
+    "price_inr": 94270,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp046",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP046_CROM",
+    "master_product_id": "MP046",
+    "platform": "Croma",
+    "price_inr": 92900,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp046",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP046_VIJA",
+    "master_product_id": "MP046",
+    "platform": "Vijay Sales",
+    "price_inr": 94720,
+    "rating": 3.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp046",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP046_RELI",
+    "master_product_id": "MP046",
+    "platform": "Reliance Digital",
+    "price_inr": 97310,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp046",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP047_AMAZ",
+    "master_product_id": "MP047",
+    "platform": "Amazon",
+    "price_inr": 235500,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp047",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP047_FLIP",
+    "master_product_id": "MP047",
+    "platform": "Flipkart",
+    "price_inr": 228550,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp047",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP047_CROM",
+    "master_product_id": "MP047",
+    "platform": "Croma",
+    "price_inr": 243500,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp047",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP047_VIJA",
+    "master_product_id": "MP047",
+    "platform": "Vijay Sales",
+    "price_inr": 237930,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp047",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP047_RELI",
+    "master_product_id": "MP047",
+    "platform": "Reliance Digital",
+    "price_inr": 247080,
+    "rating": 3.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp047",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP048_AMAZ",
+    "master_product_id": "MP048",
+    "platform": "Amazon",
+    "price_inr": 136250,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp048",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP048_FLIP",
+    "master_product_id": "MP048",
+    "platform": "Flipkart",
+    "price_inr": 142080,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp048",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP048_CROM",
+    "master_product_id": "MP048",
+    "platform": "Croma",
+    "price_inr": 143770,
+    "rating": 3.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp048",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP048_VIJA",
+    "master_product_id": "MP048",
+    "platform": "Vijay Sales",
+    "price_inr": 146600,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp048",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP048_RELI",
+    "master_product_id": "MP048",
+    "platform": "Reliance Digital",
+    "price_inr": 148210,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp048",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP049_AMAZ",
+    "master_product_id": "MP049",
+    "platform": "Amazon",
+    "price_inr": 102590,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp049",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP049_FLIP",
+    "master_product_id": "MP049",
+    "platform": "Flipkart",
+    "price_inr": 98420,
+    "rating": 3.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp049",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP049_CROM",
+    "master_product_id": "MP049",
+    "platform": "Croma",
+    "price_inr": 100710,
+    "rating": 3.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp049",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP049_VIJA",
+    "master_product_id": "MP049",
+    "platform": "Vijay Sales",
+    "price_inr": 99620,
+    "rating": 4.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp049",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP049_RELI",
+    "master_product_id": "MP049",
+    "platform": "Reliance Digital",
+    "price_inr": 102800,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp049",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP050_AMAZ",
+    "master_product_id": "MP050",
+    "platform": "Amazon",
+    "price_inr": 207840,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp050",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP050_FLIP",
+    "master_product_id": "MP050",
+    "platform": "Flipkart",
+    "price_inr": 199570,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp050",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP050_CROM",
+    "master_product_id": "MP050",
+    "platform": "Croma",
+    "price_inr": 200600,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp050",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP050_VIJA",
+    "master_product_id": "MP050",
+    "platform": "Vijay Sales",
+    "price_inr": 205700,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp050",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP050_RELI",
+    "master_product_id": "MP050",
+    "platform": "Reliance Digital",
+    "price_inr": 207610,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp050",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP051_AMAZ",
+    "master_product_id": "MP051",
+    "platform": "Amazon",
+    "price_inr": 48760,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp051",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP051_FLIP",
+    "master_product_id": "MP051",
+    "platform": "Flipkart",
+    "price_inr": 46470,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp051",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP051_CROM",
+    "master_product_id": "MP051",
+    "platform": "Croma",
+    "price_inr": 46900,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp051",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP051_VIJA",
+    "master_product_id": "MP051",
+    "platform": "Vijay Sales",
+    "price_inr": 46500,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp051",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP051_RELI",
+    "master_product_id": "MP051",
+    "platform": "Reliance Digital",
+    "price_inr": 46570,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp051",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP052_AMAZ",
+    "master_product_id": "MP052",
+    "platform": "Amazon",
+    "price_inr": 157610,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp052",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP052_FLIP",
+    "master_product_id": "MP052",
+    "platform": "Flipkart",
+    "price_inr": 158940,
+    "rating": 4.8,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp052",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP052_CROM",
+    "master_product_id": "MP052",
+    "platform": "Croma",
+    "price_inr": 159860,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp052",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP052_VIJA",
+    "master_product_id": "MP052",
+    "platform": "Vijay Sales",
+    "price_inr": 158720,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp052",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP052_RELI",
+    "master_product_id": "MP052",
+    "platform": "Reliance Digital",
+    "price_inr": 166400,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp052",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP053_AMAZ",
+    "master_product_id": "MP053",
+    "platform": "Amazon",
+    "price_inr": 35490,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp053",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP053_FLIP",
+    "master_product_id": "MP053",
+    "platform": "Flipkart",
+    "price_inr": 35520,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp053",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP053_CROM",
+    "master_product_id": "MP053",
+    "platform": "Croma",
+    "price_inr": 35610,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp053",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP053_VIJA",
+    "master_product_id": "MP053",
+    "platform": "Vijay Sales",
+    "price_inr": 36720,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp053",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP053_RELI",
+    "master_product_id": "MP053",
+    "platform": "Reliance Digital",
+    "price_inr": 36350,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp053",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP054_AMAZ",
+    "master_product_id": "MP054",
+    "platform": "Amazon",
+    "price_inr": 188670,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp054",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP054_FLIP",
+    "master_product_id": "MP054",
+    "platform": "Flipkart",
+    "price_inr": 196010,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp054",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP054_CROM",
+    "master_product_id": "MP054",
+    "platform": "Croma",
+    "price_inr": 201040,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp054",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP054_VIJA",
+    "master_product_id": "MP054",
+    "platform": "Vijay Sales",
+    "price_inr": 195770,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp054",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP054_RELI",
+    "master_product_id": "MP054",
+    "platform": "Reliance Digital",
+    "price_inr": 190750,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp054",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP055_AMAZ",
+    "master_product_id": "MP055",
+    "platform": "Amazon",
+    "price_inr": 242130,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp055",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP055_FLIP",
+    "master_product_id": "MP055",
+    "platform": "Flipkart",
+    "price_inr": 240910,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp055",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP055_CROM",
+    "master_product_id": "MP055",
+    "platform": "Croma",
+    "price_inr": 253410,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp055",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP055_VIJA",
+    "master_product_id": "MP055",
+    "platform": "Vijay Sales",
+    "price_inr": 260490,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp055",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP055_RELI",
+    "master_product_id": "MP055",
+    "platform": "Reliance Digital",
+    "price_inr": 256840,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp055",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP056_AMAZ",
+    "master_product_id": "MP056",
+    "platform": "Amazon",
+    "price_inr": 121490,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp056",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP056_FLIP",
+    "master_product_id": "MP056",
+    "platform": "Flipkart",
+    "price_inr": 120230,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp056",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP056_CROM",
+    "master_product_id": "MP056",
+    "platform": "Croma",
+    "price_inr": 123250,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp056",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP056_VIJA",
+    "master_product_id": "MP056",
+    "platform": "Vijay Sales",
+    "price_inr": 120970,
+    "rating": 4.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp056",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP056_RELI",
+    "master_product_id": "MP056",
+    "platform": "Reliance Digital",
+    "price_inr": 127190,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp056",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP057_AMAZ",
+    "master_product_id": "MP057",
+    "platform": "Amazon",
+    "price_inr": 36680,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp057",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP057_FLIP",
+    "master_product_id": "MP057",
+    "platform": "Flipkart",
+    "price_inr": 37480,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp057",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP057_CROM",
+    "master_product_id": "MP057",
+    "platform": "Croma",
+    "price_inr": 37540,
+    "rating": 4.8,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp057",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP057_VIJA",
+    "master_product_id": "MP057",
+    "platform": "Vijay Sales",
+    "price_inr": 38510,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp057",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP057_RELI",
+    "master_product_id": "MP057",
+    "platform": "Reliance Digital",
+    "price_inr": 36040,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp057",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP058_AMAZ",
+    "master_product_id": "MP058",
+    "platform": "Amazon",
+    "price_inr": 65210,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp058",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP058_FLIP",
+    "master_product_id": "MP058",
+    "platform": "Flipkart",
+    "price_inr": 68390,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp058",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP058_CROM",
+    "master_product_id": "MP058",
+    "platform": "Croma",
+    "price_inr": 67640,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp058",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP058_VIJA",
+    "master_product_id": "MP058",
+    "platform": "Vijay Sales",
+    "price_inr": 65380,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp058",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP058_RELI",
+    "master_product_id": "MP058",
+    "platform": "Reliance Digital",
+    "price_inr": 69760,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp058",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP059_AMAZ",
+    "master_product_id": "MP059",
+    "platform": "Amazon",
+    "price_inr": 138100,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp059",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP059_FLIP",
+    "master_product_id": "MP059",
+    "platform": "Flipkart",
+    "price_inr": 133970,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp059",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP059_CROM",
+    "master_product_id": "MP059",
+    "platform": "Croma",
+    "price_inr": 144970,
+    "rating": 4.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp059",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP059_VIJA",
+    "master_product_id": "MP059",
+    "platform": "Vijay Sales",
+    "price_inr": 139580,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp059",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP059_RELI",
+    "master_product_id": "MP059",
+    "platform": "Reliance Digital",
+    "price_inr": 140540,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp059",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP060_AMAZ",
+    "master_product_id": "MP060",
+    "platform": "Amazon",
+    "price_inr": 252980,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp060",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP060_FLIP",
+    "master_product_id": "MP060",
+    "platform": "Flipkart",
+    "price_inr": 246130,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp060",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP060_CROM",
+    "master_product_id": "MP060",
+    "platform": "Croma",
+    "price_inr": 245240,
+    "rating": 4.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp060",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP060_VIJA",
+    "master_product_id": "MP060",
+    "platform": "Vijay Sales",
+    "price_inr": 261550,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp060",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP060_RELI",
+    "master_product_id": "MP060",
+    "platform": "Reliance Digital",
+    "price_inr": 249700,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp060",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP061_AMAZ",
+    "master_product_id": "MP061",
+    "platform": "Amazon",
+    "price_inr": 252020,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp061",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP061_FLIP",
+    "master_product_id": "MP061",
+    "platform": "Flipkart",
+    "price_inr": 248580,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp061",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP061_CROM",
+    "master_product_id": "MP061",
+    "platform": "Croma",
+    "price_inr": 261250,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp061",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP061_VIJA",
+    "master_product_id": "MP061",
+    "platform": "Vijay Sales",
+    "price_inr": 267650,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp061",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP061_RELI",
+    "master_product_id": "MP061",
+    "platform": "Reliance Digital",
+    "price_inr": 265450,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp061",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP062_AMAZ",
+    "master_product_id": "MP062",
+    "platform": "Amazon",
+    "price_inr": 134520,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp062",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP062_FLIP",
+    "master_product_id": "MP062",
+    "platform": "Flipkart",
+    "price_inr": 134410,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp062",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP062_CROM",
+    "master_product_id": "MP062",
+    "platform": "Croma",
+    "price_inr": 143490,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp062",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP062_VIJA",
+    "master_product_id": "MP062",
+    "platform": "Vijay Sales",
+    "price_inr": 137140,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp062",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP062_RELI",
+    "master_product_id": "MP062",
+    "platform": "Reliance Digital",
+    "price_inr": 137940,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp062",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP063_AMAZ",
+    "master_product_id": "MP063",
+    "platform": "Amazon",
+    "price_inr": 58890,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp063",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP063_FLIP",
+    "master_product_id": "MP063",
+    "platform": "Flipkart",
+    "price_inr": 61090,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp063",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP063_CROM",
+    "master_product_id": "MP063",
+    "platform": "Croma",
+    "price_inr": 62820,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp063",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP063_VIJA",
+    "master_product_id": "MP063",
+    "platform": "Vijay Sales",
+    "price_inr": 61600,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp063",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP063_RELI",
+    "master_product_id": "MP063",
+    "platform": "Reliance Digital",
+    "price_inr": 62150,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp063",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP064_AMAZ",
+    "master_product_id": "MP064",
+    "platform": "Amazon",
+    "price_inr": 173850,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp064",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP064_FLIP",
+    "master_product_id": "MP064",
+    "platform": "Flipkart",
+    "price_inr": 179670,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp064",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP064_CROM",
+    "master_product_id": "MP064",
+    "platform": "Croma",
+    "price_inr": 182440,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp064",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP064_VIJA",
+    "master_product_id": "MP064",
+    "platform": "Vijay Sales",
+    "price_inr": 177240,
+    "rating": 3.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp064",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP064_RELI",
+    "master_product_id": "MP064",
+    "platform": "Reliance Digital",
+    "price_inr": 178730,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp064",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP065_AMAZ",
+    "master_product_id": "MP065",
+    "platform": "Amazon",
+    "price_inr": 340480,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp065",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP065_FLIP",
+    "master_product_id": "MP065",
+    "platform": "Flipkart",
+    "price_inr": 344210,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp065",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP065_CROM",
+    "master_product_id": "MP065",
+    "platform": "Croma",
+    "price_inr": 343450,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp065",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP065_VIJA",
+    "master_product_id": "MP065",
+    "platform": "Vijay Sales",
+    "price_inr": 330090,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp065",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP065_RELI",
+    "master_product_id": "MP065",
+    "platform": "Reliance Digital",
+    "price_inr": 341650,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp065",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP066_AMAZ",
+    "master_product_id": "MP066",
+    "platform": "Amazon",
+    "price_inr": 290020,
+    "rating": 3.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp066",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP066_FLIP",
+    "master_product_id": "MP066",
+    "platform": "Flipkart",
+    "price_inr": 276420,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp066",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP066_CROM",
+    "master_product_id": "MP066",
+    "platform": "Croma",
+    "price_inr": 286590,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp066",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP066_VIJA",
+    "master_product_id": "MP066",
+    "platform": "Vijay Sales",
+    "price_inr": 300430,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp066",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP066_RELI",
+    "master_product_id": "MP066",
+    "platform": "Reliance Digital",
+    "price_inr": 295800,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp066",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP067_AMAZ",
+    "master_product_id": "MP067",
+    "platform": "Amazon",
+    "price_inr": 50720,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp067",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP067_FLIP",
+    "master_product_id": "MP067",
+    "platform": "Flipkart",
+    "price_inr": 50810,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp067",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP067_CROM",
+    "master_product_id": "MP067",
+    "platform": "Croma",
+    "price_inr": 53290,
+    "rating": 4.8,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp067",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP067_VIJA",
+    "master_product_id": "MP067",
+    "platform": "Vijay Sales",
+    "price_inr": 52020,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp067",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP067_RELI",
+    "master_product_id": "MP067",
+    "platform": "Reliance Digital",
+    "price_inr": 53320,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp067",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP068_AMAZ",
+    "master_product_id": "MP068",
+    "platform": "Amazon",
+    "price_inr": 4010,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp068",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP068_FLIP",
+    "master_product_id": "MP068",
+    "platform": "Flipkart",
+    "price_inr": 3980,
+    "rating": 4.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp068",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP068_CROM",
+    "master_product_id": "MP068",
+    "platform": "Croma",
+    "price_inr": 4080,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp068",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP068_VIJA",
+    "master_product_id": "MP068",
+    "platform": "Vijay Sales",
+    "price_inr": 3880,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp068",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP068_RELI",
+    "master_product_id": "MP068",
+    "platform": "Reliance Digital",
+    "price_inr": 4030,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp068",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP069_AMAZ",
+    "master_product_id": "MP069",
+    "platform": "Amazon",
+    "price_inr": 29200,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp069",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP069_FLIP",
+    "master_product_id": "MP069",
+    "platform": "Flipkart",
+    "price_inr": 29660,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp069",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP069_CROM",
+    "master_product_id": "MP069",
+    "platform": "Croma",
+    "price_inr": 29090,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp069",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP069_VIJA",
+    "master_product_id": "MP069",
+    "platform": "Vijay Sales",
+    "price_inr": 28640,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp069",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP069_RELI",
+    "master_product_id": "MP069",
+    "platform": "Reliance Digital",
+    "price_inr": 30000,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp069",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP070_AMAZ",
+    "master_product_id": "MP070",
+    "platform": "Amazon",
+    "price_inr": 47460,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp070",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP070_FLIP",
+    "master_product_id": "MP070",
+    "platform": "Flipkart",
+    "price_inr": 45570,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp070",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP070_CROM",
+    "master_product_id": "MP070",
+    "platform": "Croma",
+    "price_inr": 47210,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp070",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP070_VIJA",
+    "master_product_id": "MP070",
+    "platform": "Vijay Sales",
+    "price_inr": 49060,
+    "rating": 4.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp070",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP070_RELI",
+    "master_product_id": "MP070",
+    "platform": "Reliance Digital",
+    "price_inr": 46750,
+    "rating": 4.7,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp070",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP071_AMAZ",
+    "master_product_id": "MP071",
+    "platform": "Amazon",
+    "price_inr": 13300,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp071",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP071_FLIP",
+    "master_product_id": "MP071",
+    "platform": "Flipkart",
+    "price_inr": 12970,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp071",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP071_CROM",
+    "master_product_id": "MP071",
+    "platform": "Croma",
+    "price_inr": 13150,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp071",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP071_VIJA",
+    "master_product_id": "MP071",
+    "platform": "Vijay Sales",
+    "price_inr": 13690,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp071",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP071_RELI",
+    "master_product_id": "MP071",
+    "platform": "Reliance Digital",
+    "price_inr": 13430,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp071",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP072_AMAZ",
+    "master_product_id": "MP072",
+    "platform": "Amazon",
+    "price_inr": 25440,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp072",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP072_FLIP",
+    "master_product_id": "MP072",
+    "platform": "Flipkart",
+    "price_inr": 26310,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp072",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP072_CROM",
+    "master_product_id": "MP072",
+    "platform": "Croma",
+    "price_inr": 26640,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp072",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP072_VIJA",
+    "master_product_id": "MP072",
+    "platform": "Vijay Sales",
+    "price_inr": 27420,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp072",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP072_RELI",
+    "master_product_id": "MP072",
+    "platform": "Reliance Digital",
+    "price_inr": 26930,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp072",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP073_AMAZ",
+    "master_product_id": "MP073",
+    "platform": "Amazon",
+    "price_inr": 6870,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp073",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP073_FLIP",
+    "master_product_id": "MP073",
+    "platform": "Flipkart",
+    "price_inr": 6690,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp073",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP073_CROM",
+    "master_product_id": "MP073",
+    "platform": "Croma",
+    "price_inr": 7140,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp073",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP073_VIJA",
+    "master_product_id": "MP073",
+    "platform": "Vijay Sales",
+    "price_inr": 7240,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp073",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP073_RELI",
+    "master_product_id": "MP073",
+    "platform": "Reliance Digital",
+    "price_inr": 7190,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp073",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP074_AMAZ",
+    "master_product_id": "MP074",
+    "platform": "Amazon",
+    "price_inr": 27170,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp074",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP074_FLIP",
+    "master_product_id": "MP074",
+    "platform": "Flipkart",
+    "price_inr": 27780,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp074",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP074_CROM",
+    "master_product_id": "MP074",
+    "platform": "Croma",
+    "price_inr": 27230,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp074",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP074_VIJA",
+    "master_product_id": "MP074",
+    "platform": "Vijay Sales",
+    "price_inr": 27770,
+    "rating": 3.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp074",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP074_RELI",
+    "master_product_id": "MP074",
+    "platform": "Reliance Digital",
+    "price_inr": 27560,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp074",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP075_AMAZ",
+    "master_product_id": "MP075",
+    "platform": "Amazon",
+    "price_inr": 9110,
+    "rating": 4.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp075",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP075_FLIP",
+    "master_product_id": "MP075",
+    "platform": "Flipkart",
+    "price_inr": 8950,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp075",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP075_CROM",
+    "master_product_id": "MP075",
+    "platform": "Croma",
+    "price_inr": 9160,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp075",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP075_VIJA",
+    "master_product_id": "MP075",
+    "platform": "Vijay Sales",
+    "price_inr": 8850,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp075",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP075_RELI",
+    "master_product_id": "MP075",
+    "platform": "Reliance Digital",
+    "price_inr": 8890,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp075",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP076_AMAZ",
+    "master_product_id": "MP076",
+    "platform": "Amazon",
+    "price_inr": 48260,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp076",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP076_FLIP",
+    "master_product_id": "MP076",
+    "platform": "Flipkart",
+    "price_inr": 46630,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp076",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP076_CROM",
+    "master_product_id": "MP076",
+    "platform": "Croma",
+    "price_inr": 49920,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp076",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP076_VIJA",
+    "master_product_id": "MP076",
+    "platform": "Vijay Sales",
+    "price_inr": 48150,
+    "rating": 3.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp076",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP076_RELI",
+    "master_product_id": "MP076",
+    "platform": "Reliance Digital",
+    "price_inr": 50810,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp076",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP077_AMAZ",
+    "master_product_id": "MP077",
+    "platform": "Amazon",
+    "price_inr": 41150,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp077",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP077_FLIP",
+    "master_product_id": "MP077",
+    "platform": "Flipkart",
+    "price_inr": 42070,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp077",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP077_CROM",
+    "master_product_id": "MP077",
+    "platform": "Croma",
+    "price_inr": 43250,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp077",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP077_VIJA",
+    "master_product_id": "MP077",
+    "platform": "Vijay Sales",
+    "price_inr": 41710,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp077",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP077_RELI",
+    "master_product_id": "MP077",
+    "platform": "Reliance Digital",
+    "price_inr": 42890,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp077",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP078_AMAZ",
+    "master_product_id": "MP078",
+    "platform": "Amazon",
+    "price_inr": 35380,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp078",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP078_FLIP",
+    "master_product_id": "MP078",
+    "platform": "Flipkart",
+    "price_inr": 34520,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp078",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP078_CROM",
+    "master_product_id": "MP078",
+    "platform": "Croma",
+    "price_inr": 36010,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp078",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP078_VIJA",
+    "master_product_id": "MP078",
+    "platform": "Vijay Sales",
+    "price_inr": 37050,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp078",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP078_RELI",
+    "master_product_id": "MP078",
+    "platform": "Reliance Digital",
+    "price_inr": 35300,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp078",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP079_AMAZ",
+    "master_product_id": "MP079",
+    "platform": "Amazon",
+    "price_inr": 4270,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp079",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP079_FLIP",
+    "master_product_id": "MP079",
+    "platform": "Flipkart",
+    "price_inr": 4300,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp079",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP079_CROM",
+    "master_product_id": "MP079",
+    "platform": "Croma",
+    "price_inr": 4100,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp079",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP079_VIJA",
+    "master_product_id": "MP079",
+    "platform": "Vijay Sales",
+    "price_inr": 4400,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp079",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP079_RELI",
+    "master_product_id": "MP079",
+    "platform": "Reliance Digital",
+    "price_inr": 4220,
+    "rating": 3.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp079",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP080_AMAZ",
+    "master_product_id": "MP080",
+    "platform": "Amazon",
+    "price_inr": 13060,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp080",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP080_FLIP",
+    "master_product_id": "MP080",
+    "platform": "Flipkart",
+    "price_inr": 12340,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp080",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP080_CROM",
+    "master_product_id": "MP080",
+    "platform": "Croma",
+    "price_inr": 12760,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp080",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP080_VIJA",
+    "master_product_id": "MP080",
+    "platform": "Vijay Sales",
+    "price_inr": 12720,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp080",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP080_RELI",
+    "master_product_id": "MP080",
+    "platform": "Reliance Digital",
+    "price_inr": 12870,
+    "rating": 3.8,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp080",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP081_AMAZ",
+    "master_product_id": "MP081",
+    "platform": "Amazon",
+    "price_inr": 35690,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp081",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP081_FLIP",
+    "master_product_id": "MP081",
+    "platform": "Flipkart",
+    "price_inr": 35890,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp081",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP081_CROM",
+    "master_product_id": "MP081",
+    "platform": "Croma",
+    "price_inr": 36450,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp081",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP081_VIJA",
+    "master_product_id": "MP081",
+    "platform": "Vijay Sales",
+    "price_inr": 38090,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp081",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP081_RELI",
+    "master_product_id": "MP081",
+    "platform": "Reliance Digital",
+    "price_inr": 37700,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp081",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP082_AMAZ",
+    "master_product_id": "MP082",
+    "platform": "Amazon",
+    "price_inr": 28960,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp082",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP082_FLIP",
+    "master_product_id": "MP082",
+    "platform": "Flipkart",
+    "price_inr": 30010,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp082",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP082_CROM",
+    "master_product_id": "MP082",
+    "platform": "Croma",
+    "price_inr": 29110,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp082",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP082_VIJA",
+    "master_product_id": "MP082",
+    "platform": "Vijay Sales",
+    "price_inr": 29200,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp082",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP082_RELI",
+    "master_product_id": "MP082",
+    "platform": "Reliance Digital",
+    "price_inr": 29080,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp082",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP083_AMAZ",
+    "master_product_id": "MP083",
+    "platform": "Amazon",
+    "price_inr": 22780,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp083",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP083_FLIP",
+    "master_product_id": "MP083",
+    "platform": "Flipkart",
+    "price_inr": 22050,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp083",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP083_CROM",
+    "master_product_id": "MP083",
+    "platform": "Croma",
+    "price_inr": 23870,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp083",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP083_VIJA",
+    "master_product_id": "MP083",
+    "platform": "Vijay Sales",
+    "price_inr": 23210,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp083",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP083_RELI",
+    "master_product_id": "MP083",
+    "platform": "Reliance Digital",
+    "price_inr": 23780,
+    "rating": 4.8,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp083",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP084_AMAZ",
+    "master_product_id": "MP084",
+    "platform": "Amazon",
+    "price_inr": 68740,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp084",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP084_FLIP",
+    "master_product_id": "MP084",
+    "platform": "Flipkart",
+    "price_inr": 68920,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp084",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP084_CROM",
+    "master_product_id": "MP084",
+    "platform": "Croma",
+    "price_inr": 71330,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp084",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP084_VIJA",
+    "master_product_id": "MP084",
+    "platform": "Vijay Sales",
+    "price_inr": 68530,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp084",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP084_RELI",
+    "master_product_id": "MP084",
+    "platform": "Reliance Digital",
+    "price_inr": 72100,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp084",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP085_AMAZ",
+    "master_product_id": "MP085",
+    "platform": "Amazon",
+    "price_inr": 104880,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp085",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP085_FLIP",
+    "master_product_id": "MP085",
+    "platform": "Flipkart",
+    "price_inr": 103480,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp085",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP085_CROM",
+    "master_product_id": "MP085",
+    "platform": "Croma",
+    "price_inr": 107180,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp085",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP085_VIJA",
+    "master_product_id": "MP085",
+    "platform": "Vijay Sales",
+    "price_inr": 103210,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp085",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP085_RELI",
+    "master_product_id": "MP085",
+    "platform": "Reliance Digital",
+    "price_inr": 109320,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp085",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP086_AMAZ",
+    "master_product_id": "MP086",
+    "platform": "Amazon",
+    "price_inr": 77040,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp086",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP086_FLIP",
+    "master_product_id": "MP086",
+    "platform": "Flipkart",
+    "price_inr": 78460,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp086",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP086_CROM",
+    "master_product_id": "MP086",
+    "platform": "Croma",
+    "price_inr": 74450,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp086",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP086_VIJA",
+    "master_product_id": "MP086",
+    "platform": "Vijay Sales",
+    "price_inr": 74510,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp086",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP086_RELI",
+    "master_product_id": "MP086",
+    "platform": "Reliance Digital",
+    "price_inr": 76830,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp086",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP087_AMAZ",
+    "master_product_id": "MP087",
+    "platform": "Amazon",
+    "price_inr": 86050,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp087",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP087_FLIP",
+    "master_product_id": "MP087",
+    "platform": "Flipkart",
+    "price_inr": 88750,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp087",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP087_CROM",
+    "master_product_id": "MP087",
+    "platform": "Croma",
+    "price_inr": 84370,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp087",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP087_VIJA",
+    "master_product_id": "MP087",
+    "platform": "Vijay Sales",
+    "price_inr": 87610,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp087",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP087_RELI",
+    "master_product_id": "MP087",
+    "platform": "Reliance Digital",
+    "price_inr": 84450,
+    "rating": 4.3,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp087",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP088_AMAZ",
+    "master_product_id": "MP088",
+    "platform": "Amazon",
+    "price_inr": 25850,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp088",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP088_FLIP",
+    "master_product_id": "MP088",
+    "platform": "Flipkart",
+    "price_inr": 25160,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp088",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP088_CROM",
+    "master_product_id": "MP088",
+    "platform": "Croma",
+    "price_inr": 26100,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp088",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP088_VIJA",
+    "master_product_id": "MP088",
+    "platform": "Vijay Sales",
+    "price_inr": 25350,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp088",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP088_RELI",
+    "master_product_id": "MP088",
+    "platform": "Reliance Digital",
+    "price_inr": 24960,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp088",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP089_AMAZ",
+    "master_product_id": "MP089",
+    "platform": "Amazon",
+    "price_inr": 148330,
+    "rating": 3.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp089",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP089_FLIP",
+    "master_product_id": "MP089",
+    "platform": "Flipkart",
+    "price_inr": 145780,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp089",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP089_CROM",
+    "master_product_id": "MP089",
+    "platform": "Croma",
+    "price_inr": 152420,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp089",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP089_VIJA",
+    "master_product_id": "MP089",
+    "platform": "Vijay Sales",
+    "price_inr": 155760,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp089",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP089_RELI",
+    "master_product_id": "MP089",
+    "platform": "Reliance Digital",
+    "price_inr": 147040,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp089",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP090_AMAZ",
+    "master_product_id": "MP090",
+    "platform": "Amazon",
+    "price_inr": 79910,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp090",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP090_FLIP",
+    "master_product_id": "MP090",
+    "platform": "Flipkart",
+    "price_inr": 75950,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp090",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP090_CROM",
+    "master_product_id": "MP090",
+    "platform": "Croma",
+    "price_inr": 78930,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp090",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP090_VIJA",
+    "master_product_id": "MP090",
+    "platform": "Vijay Sales",
+    "price_inr": 79540,
+    "rating": 4.1,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp090",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP090_RELI",
+    "master_product_id": "MP090",
+    "platform": "Reliance Digital",
+    "price_inr": 81800,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp090",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP091_AMAZ",
+    "master_product_id": "MP091",
+    "platform": "Amazon",
+    "price_inr": 37840,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp091",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP091_FLIP",
+    "master_product_id": "MP091",
+    "platform": "Flipkart",
+    "price_inr": 36000,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp091",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP091_CROM",
+    "master_product_id": "MP091",
+    "platform": "Croma",
+    "price_inr": 39150,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp091",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP091_VIJA",
+    "master_product_id": "MP091",
+    "platform": "Vijay Sales",
+    "price_inr": 37600,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp091",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP091_RELI",
+    "master_product_id": "MP091",
+    "platform": "Reliance Digital",
+    "price_inr": 36750,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp091",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP092_AMAZ",
+    "master_product_id": "MP092",
+    "platform": "Amazon",
+    "price_inr": 104640,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp092",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP092_FLIP",
+    "master_product_id": "MP092",
+    "platform": "Flipkart",
+    "price_inr": 102270,
+    "rating": 3.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp092",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP092_CROM",
+    "master_product_id": "MP092",
+    "platform": "Croma",
+    "price_inr": 105430,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp092",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP092_VIJA",
+    "master_product_id": "MP092",
+    "platform": "Vijay Sales",
+    "price_inr": 107260,
+    "rating": 3.9,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp092",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP092_RELI",
+    "master_product_id": "MP092",
+    "platform": "Reliance Digital",
+    "price_inr": 108150,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp092",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP093_AMAZ",
+    "master_product_id": "MP093",
+    "platform": "Amazon",
+    "price_inr": 143570,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp093",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP093_FLIP",
+    "master_product_id": "MP093",
+    "platform": "Flipkart",
+    "price_inr": 146520,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp093",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP093_CROM",
+    "master_product_id": "MP093",
+    "platform": "Croma",
+    "price_inr": 145640,
+    "rating": 4.2,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp093",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP093_VIJA",
+    "master_product_id": "MP093",
+    "platform": "Vijay Sales",
+    "price_inr": 150340,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp093",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP093_RELI",
+    "master_product_id": "MP093",
+    "platform": "Reliance Digital",
+    "price_inr": 145500,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/reliancedigital/mp093",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP094_AMAZ",
+    "master_product_id": "MP094",
+    "platform": "Amazon",
+    "price_inr": 176140,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp094",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP094_FLIP",
+    "master_product_id": "MP094",
+    "platform": "Flipkart",
+    "price_inr": 176300,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp094",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP094_CROM",
+    "master_product_id": "MP094",
+    "platform": "Croma",
+    "price_inr": 173550,
+    "rating": 4.0,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp094",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP094_VIJA",
+    "master_product_id": "MP094",
+    "platform": "Vijay Sales",
+    "price_inr": 180750,
+    "rating": 4.3,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp094",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP094_RELI",
+    "master_product_id": "MP094",
+    "platform": "Reliance Digital",
+    "price_inr": 172980,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp094",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP095_AMAZ",
+    "master_product_id": "MP095",
+    "platform": "Amazon",
+    "price_inr": 181520,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp095",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP095_FLIP",
+    "master_product_id": "MP095",
+    "platform": "Flipkart",
+    "price_inr": 184770,
+    "rating": 4.6,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp095",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP095_CROM",
+    "master_product_id": "MP095",
+    "platform": "Croma",
+    "price_inr": 193320,
+    "rating": 4.5,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp095",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP095_VIJA",
+    "master_product_id": "MP095",
+    "platform": "Vijay Sales",
+    "price_inr": 186630,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp095",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP095_RELI",
+    "master_product_id": "MP095",
+    "platform": "Reliance Digital",
+    "price_inr": 185200,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp095",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP096_AMAZ",
+    "master_product_id": "MP096",
+    "platform": "Amazon",
+    "price_inr": 83880,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp096",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP096_FLIP",
+    "master_product_id": "MP096",
+    "platform": "Flipkart",
+    "price_inr": 85190,
+    "rating": 4.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp096",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP096_CROM",
+    "master_product_id": "MP096",
+    "platform": "Croma",
+    "price_inr": 86950,
+    "rating": 4.4,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp096",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP096_VIJA",
+    "master_product_id": "MP096",
+    "platform": "Vijay Sales",
+    "price_inr": 88000,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp096",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP096_RELI",
+    "master_product_id": "MP096",
+    "platform": "Reliance Digital",
+    "price_inr": 87920,
+    "rating": 3.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp096",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP097_AMAZ",
+    "master_product_id": "MP097",
+    "platform": "Amazon",
+    "price_inr": 184630,
+    "rating": 4.0,
+    "availability": "In Stock",
+    "product_url": "https://example.com/amazon/mp097",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP097_FLIP",
+    "master_product_id": "MP097",
+    "platform": "Flipkart",
+    "price_inr": 177610,
+    "rating": 4.4,
+    "availability": "Few left",
+    "product_url": "https://example.com/flipkart/mp097",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP097_CROM",
+    "master_product_id": "MP097",
+    "platform": "Croma",
+    "price_inr": 188100,
+    "rating": 4.1,
+    "availability": "Few left",
+    "product_url": "https://example.com/croma/mp097",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP097_VIJA",
+    "master_product_id": "MP097",
+    "platform": "Vijay Sales",
+    "price_inr": 191000,
+    "rating": 4.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/vijaysales/mp097",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP097_RELI",
+    "master_product_id": "MP097",
+    "platform": "Reliance Digital",
+    "price_inr": 188310,
+    "rating": 4.4,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp097",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP098_AMAZ",
+    "master_product_id": "MP098",
+    "platform": "Amazon",
+    "price_inr": 66300,
+    "rating": 4.9,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp098",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP098_FLIP",
+    "master_product_id": "MP098",
+    "platform": "Flipkart",
+    "price_inr": 67710,
+    "rating": 4.2,
+    "availability": "In Stock",
+    "product_url": "https://example.com/flipkart/mp098",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP098_CROM",
+    "master_product_id": "MP098",
+    "platform": "Croma",
+    "price_inr": 67400,
+    "rating": 4.5,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp098",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP098_VIJA",
+    "master_product_id": "MP098",
+    "platform": "Vijay Sales",
+    "price_inr": 70960,
+    "rating": 4.6,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp098",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP098_RELI",
+    "master_product_id": "MP098",
+    "platform": "Reliance Digital",
+    "price_inr": 68880,
+    "rating": 4.3,
+    "availability": "In Stock",
+    "product_url": "https://example.com/reliancedigital/mp098",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP099_AMAZ",
+    "master_product_id": "MP099",
+    "platform": "Amazon",
+    "price_inr": 36720,
+    "rating": 4.0,
+    "availability": "Few left",
+    "product_url": "https://example.com/amazon/mp099",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP099_FLIP",
+    "master_product_id": "MP099",
+    "platform": "Flipkart",
+    "price_inr": 36150,
+    "rating": 3.8,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp099",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP099_CROM",
+    "master_product_id": "MP099",
+    "platform": "Croma",
+    "price_inr": 36600,
+    "rating": 4.2,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/croma/mp099",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP099_VIJA",
+    "master_product_id": "MP099",
+    "platform": "Vijay Sales",
+    "price_inr": 37410,
+    "rating": 3.8,
+    "availability": "Few left",
+    "product_url": "https://example.com/vijaysales/mp099",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP099_RELI",
+    "master_product_id": "MP099",
+    "platform": "Reliance Digital",
+    "price_inr": 36350,
+    "rating": 4.7,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp099",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP100_AMAZ",
+    "master_product_id": "MP100",
+    "platform": "Amazon",
+    "price_inr": 52090,
+    "rating": 4.6,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/amazon/mp100",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP100_FLIP",
+    "master_product_id": "MP100",
+    "platform": "Flipkart",
+    "price_inr": 52740,
+    "rating": 4.1,
+    "availability": "Limited Stock",
+    "product_url": "https://example.com/flipkart/mp100",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP100_CROM",
+    "master_product_id": "MP100",
+    "platform": "Croma",
+    "price_inr": 52480,
+    "rating": 3.9,
+    "availability": "In Stock",
+    "product_url": "https://example.com/croma/mp100",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP100_VIJA",
+    "master_product_id": "MP100",
+    "platform": "Vijay Sales",
+    "price_inr": 52570,
+    "rating": 4.7,
+    "availability": "In Stock",
+    "product_url": "https://example.com/vijaysales/mp100",
+    "reviews_count": 100
+  },
+  {
+    "_id": "PL_MP100_RELI",
+    "master_product_id": "MP100",
+    "platform": "Reliance Digital",
+    "price_inr": 50170,
+    "rating": 4.5,
+    "availability": "Few left",
+    "product_url": "https://example.com/reliancedigital/mp100",
+    "reviews_count": 100
+  }
+]

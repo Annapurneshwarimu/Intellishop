@@ -1,0 +1,12 @@
+[
+    {
+        "review_text": "This product is great! I love it.",
+        "platform": "Amazon",
+        "sentiment": "positive"
+    },
+    {
+        "review_text": "Terrible quality, broke after one day.",
+        "platform": "Flipkart",
+        "sentiment": "negative"
+    }
+]

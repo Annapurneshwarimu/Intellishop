@@ -1,0 +1,32 @@
+[
+    {
+        "review_text": "This laptop is absolutely amazing! Great performance and battery life.",
+        "rating": 5,
+        "platform": "Amazon",
+        "sentiment": "positive"
+    },
+    {
+        "review_text": "Terrible product. Very slow and crashes frequently.",
+        "rating": 1,
+        "platform": "Flipkart",
+        "sentiment": "negative"
+    },
+    {
+        "review_text": "Good value for money. Decent build quality.",
+        "rating": 4,
+        "platform": "Amazon",
+        "sentiment": "positive"
+    },
+    {
+        "review_text": "Screen is not bright enough. Disappointed with display quality.",
+        "rating": 2,
+        "platform": "Croma",
+        "sentiment": "negative"
+    },
+    {
+        "review_text": "Excellent laptop for the price. Highly recommended!",
+        "rating": 5,
+        "platform": "Amazon",
+        "sentiment": "positive"
+    }
+]
